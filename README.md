@@ -1,10 +1,13 @@
 ## Innehållsförteckning
-- ### [Mikrokontroller & Inbyggda system]
-- ### [Data & Information]
-- ### [Internet of Things (IoT)]
-- ### [Verktygskedja i Arduino IDE]
-- ### [Blinkprogram]
+- ### Mikrokontroller & Inbyggda system
+- ### Data & Information
+- ### Internet of Things (IoT)
+- ### Verktygskedja i Arduino IDE
+- ### Blinkprogram
+
+
 ## Microcontroller
+---
 - **CPU** = Själva hjärnan i en microcontroller som tar hand om firmware instruktioner
     
 - **Minne** = Minne som lagrar och håller koll på firmware instruktioner som körs under stunden.
@@ -17,6 +20,8 @@
 ![NodeMCU ESP8266 Pinout](Image/image_1.png)
 
 ## Data & Information
+---
+
 ### Data
 - Det är råa uppgifter som ofta är nummer eller text men också kan vara symboler som representerar någonting abstrakt
 - Förtydlig Illustration: Se det som bitar som inte har någon mening
@@ -32,6 +37,7 @@
 (Example Kontoret är 28.5 °C)
 
 ## Internet of Things
+---
 ### Kommunikationsprotokoll
 - **TCP (Transmission Control Protocol)** =
 Fundamentala grunden för att kommunikation ska fungera mellan olika enheter
@@ -63,6 +69,7 @@ Fundamentala grunden för att kommunikation ska fungera mellan olika enheter
 (Example 192.168.1.45) (Hem adress)
 
 ## Verktygskedja/pipeline 
+---
 
 ### Source code -> 
 - Logisk datorspråk som människor använder som skulle kunna vara Högnivåspråk eller Lågnivåspråk
@@ -94,7 +101,8 @@ Fundamentala grunden för att kommunikation ska fungera mellan olika enheter
                                    [Library] ────┘
 
 ## Blinkprogram
-Kod som användes under Blinkprogram
+---
+Kod som användes under blinkprogram
 
 ```
 //  Denna rad körs i början av programet för att få en start
