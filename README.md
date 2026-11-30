@@ -41,9 +41,6 @@ Fundamentala grunden för att kommunikation ska fungera mellan olika enheter
 [Klient] ──── Request (Fråga) ────▶ [Server]
 [Klient] ◀─── Response (Svar) ──── [Server]
 
-
-- (Exempelvis [Klient] Mobiltelefonen, datorn, mikrokontroller, surfplatta
-[Server] olika databaser i världen, eller hemmagjort)
 ![NodeMCU ESP8266 Pinout](Image/image_2.png)
 
 ### MQTT (Message Queuing Telemetry Transport), (Mellanhand stadium som dirigerar)
