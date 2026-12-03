@@ -1,3 +1,7 @@
+---
+feature: 2_👤_Body/01_⽊_Tree_of_life/004_⚪️L4_Disciplines/0001_Current/00003_🎓_Education_MDU/04_Education_MDU/ITE_130_Interaktiva användargränssnitt/Uni/Repo/Image/image_1.png
+thumbnail: thumbnails/resized/1dc199d02884a3d2d2d6010dfaa2c362_86cf658e.webp
+---
 ## Innehållsförteckning
 - ### Mikrokontroller & Inbyggda system
 - ### Data & Information
