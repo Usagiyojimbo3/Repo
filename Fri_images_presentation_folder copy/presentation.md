@@ -27,12 +27,15 @@
 The Five Stages
 1. Atoms
 2. Molecules
+<br><br>
     Bootstrap <--- Inne i detta lager
-3. Organisms
+4. Organisms
+<br><br>
     Chart.js <--- Nästa lager
-4. Templates
-5. Pages
+6. Templates
+7. Pages
 
+<br><br>
 ## Målarduken & Ramen
 Steg 1
 - För att kunna börja med rita så behövs det en ram
