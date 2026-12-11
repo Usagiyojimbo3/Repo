@@ -1,0 +1,463 @@
+[
+  {
+    "studentId": "elev-1",
+    "bpm": 76,
+    "subject": "Svenska",
+    "activity": "Genomgång",
+    "timestamp": "09:00:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 79,
+    "subject": "Svenska",
+    "activity": "Genomgång",
+    "timestamp": "09:04:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 84,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:10:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 96,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:15:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 108,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:20:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 101,
+    "subject": "Svenska",
+    "activity": "Skrivuppgift",
+    "timestamp": "09:25:00",
+    "normalMin": 65,
+    "normalMax": 90,
+    "supportBpm": 88
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 91,
+    "subject": "Svenska",
+    "activity": "Skrivuppgift",
+    "timestamp": "09:30:00",
+    "normalMin": 65,
+    "normalMax": 90,
+    "supportBpm": 82
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 88,
+    "subject": "Socialkunskap",
+    "activity": "Gruppsamtal",
+    "timestamp": "10:00:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 93,
+    "subject": "Socialkunskap",
+    "activity": "Gruppsamtal",
+    "timestamp": "10:10:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 94,
+    "subject": "Socialkunskap",
+    "activity": "Gruppsamtal",
+    "timestamp": "10:15:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 83,
+    "subject": "Naturkunskap",
+    "activity": "Laboration",
+    "timestamp": "11:00:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 86,
+    "subject": "Naturkunskap",
+    "activity": "Laboration",
+    "timestamp": "11:08:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 82,
+    "subject": "Bild",
+    "activity": "Rast",
+    "timestamp": "11:30:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 87,
+    "subject": "Bild",
+    "activity": "Lunch",
+    "timestamp": "11:45:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 80,
+    "subject": "Matematik",
+    "activity": "Eget arbete",
+    "timestamp": "13:00:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 85,
+    "subject": "Matematik",
+    "activity": "Eget arbete",
+    "timestamp": "13:15:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 82,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:00:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 96,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:05:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-1",
+    "bpm": 102,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:10:00",
+    "normalMin": 65,
+    "normalMax": 90
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 82,
+    "subject": "Svenska",
+    "activity": "Genomgång",
+    "timestamp": "09:10:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 92,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:15:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 96,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:20:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 91,
+    "subject": "Socialkunskap",
+    "activity": "Gruppsamtal",
+    "timestamp": "10:05:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 95,
+    "subject": "Socialkunskap",
+    "activity": "Gruppsamtal",
+    "timestamp": "10:10:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 80,
+    "subject": "Naturkunskap",
+    "activity": "Laboration",
+    "timestamp": "11:05:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 82,
+    "subject": "Bild",
+    "activity": "Rast",
+    "timestamp": "11:45:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 81,
+    "subject": "Matematik",
+    "activity": "Eget arbete",
+    "timestamp": "13:05:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 82,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:00:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 83,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:05:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-2",
+    "bpm": 84,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:10:00",
+    "normalMin": 60,
+    "normalMax": 85
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 90,
+    "subject": "Svenska",
+    "activity": "Genomgång",
+    "timestamp": "09:15:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 98,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:20:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 104,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:25:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 93,
+    "subject": "Socialkunskap",
+    "activity": "Gruppsamtal",
+    "timestamp": "10:05:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 88,
+    "subject": "Naturkunskap",
+    "activity": "Laboration",
+    "timestamp": "11:05:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 101,
+    "subject": "Bild",
+    "activity": "Rast",
+    "timestamp": "11:45:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 103,
+    "subject": "Bild",
+    "activity": "Lunch",
+    "timestamp": "11:50:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 98,
+    "subject": "Matematik",
+    "activity": "Eget arbete",
+    "timestamp": "13:10:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 101,
+    "subject": "Matematik",
+    "activity": "Eget arbete",
+    "timestamp": "13:15:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 90,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:00:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 98,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:05:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-3",
+    "bpm": 103,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:10:00",
+    "normalMin": 70,
+    "normalMax": 95
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 84,
+    "subject": "Svenska",
+    "activity": "Tyst läsning",
+    "timestamp": "09:10:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 87,
+    "subject": "Socialkunskap",
+    "activity": "Gruppsamtal",
+    "timestamp": "10:10:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 93,
+    "subject": "Naturkunskap",
+    "activity": "Laboration",
+    "timestamp": "11:05:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 95,
+    "subject": "Naturkunskap",
+    "activity": "Laboration",
+    "timestamp": "11:10:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 80,
+    "subject": "Bild",
+    "activity": "Rast",
+    "timestamp": "11:45:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 86,
+    "subject": "Matematik",
+    "activity": "Eget arbete",
+    "timestamp": "13:10:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 80,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:00:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 84,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:05:00",
+    "normalMin": 65,
+    "normalMax": 88
+  },
+  {
+    "studentId": "elev-4",
+    "bpm": 86,
+    "subject": "Engelska",
+    "activity": "Läsuppgift",
+    "timestamp": "14:10:00",
+    "normalMin": 65,
+    "normalMax": 88
+  }
+]

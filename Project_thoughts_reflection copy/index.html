@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8f6">
+    <title>CalmWave – stöd genom sammanhang</title>
+    <!-- Bootstrap ger färdiga rutnät, knappar och tillgängliga grundstilar. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar calm-navbar">
+      <div class="container-fluid calm-navbar-inner">
+        <a class="navbar-brand calm-brand" href="#" aria-label="CalmWave startsida"><span class="brand-mark" aria-hidden="true">~</span> CalmWave</a>
+        <!-- Rollknapparna byter vy, men alla vyer använder samma sensordata. -->
+        <div class="role-switch" role="group" aria-label="Välj användarvy">
+          <button class="role-button btn btn-sm is-active" type="button" data-role="teacher" aria-pressed="true">Lärare</button>
+          <button class="role-button btn btn-sm" type="button" data-role="student" aria-pressed="false">Elev</button>
+          <button class="role-button btn btn-sm" type="button" data-role="parent" aria-pressed="false">Vårdnadshavare</button>
+        </div>
+        <button id="simulation-toggle" class="btn btn-sm simulation-button" type="button" disabled>Starta live-simulering</button>
+      </div>
+    </nav>
+
+    <main class="container-fluid app-shell">
+      <div id="app-status" class="visually-hidden" role="status" aria-live="polite"></div>
+      <div id="load-error" class="alert alert-warning d-none" role="alert"></div>
+
+      <!-- Lärarvyn börjar med överblicken och går sedan närmare en lektion. -->
+      <section id="teacher-view" class="role-view" aria-labelledby="teacher-title">
+        <header class="page-heading">
+          <div>
+            <p class="eyebrow">Demodata · tisdag · skoldagens överblick</p>
+            <h1 id="teacher-title">Se dagens rytm</h1>
+            <p class="heading-copy">En gruppöversikt som hjälper dig hitta lektionen att undersöka närmare.</p>
+          </div>
+          <p class="group-badge"><span class="status-dot"></span><span id="group-label">Grupp A · 4 elever</span></p>
+        </header>
+
+        <section class="overview-section" aria-labelledby="rhythm-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">Lager 1 · kartan</p><h2 id="rhythm-title">Vilken lektion behöver följas upp?</h2></div>
+            <p class="chart-explainer">Stapellängd = elever med minst 5 min utanför sin egen baslinje</p>
+          </div>
+          <div class="chart-toolbar">
+            <div class="chart-legends">
+              <div class="period-legend" aria-label="Bakgrundsfärger visar lektionens del av dagen">
+                <span><i class="period-swatch morning"></i>Förmiddag</span>
+                <span><i class="period-swatch lunch"></i>Lunch</span>
+                <span><i class="period-swatch afternoon"></i>Eftermiddag</span>
+              </div>
+              <div class="signal-legend" aria-label="Stapelfärg visar andelen elever med en signal">
+                <span><i class="signal-swatch signal-low"></i>Lägre andel</span>
+                <span><i class="signal-swatch signal-mid"></i>Mellan</span>
+                <span><i class="signal-swatch signal-high"></i>Högre andel</span>
+              </div>
+            </div>
+            <div class="chart-order" role="group" aria-label="Sortera lektioner">
+              <button class="chart-order-button is-active" type="button" data-chart-order="ranked" aria-pressed="true">Flest signaler först</button>
+              <button class="chart-order-button" type="button" data-chart-order="time" aria-pressed="false">Tidsordning</button>
+            </div>
+          </div>
+          <div class="chart-frame overview-chart-frame">
+            <!-- Canvas är diagrammets rityta; app.js hittar den med dess id. -->
+            <canvas id="day-chart" aria-label="Horisontellt stapeldiagram över antal elever per lektion med avvikelse från egen baslinje"></canvas>
+          </div>
+          <p class="chart-hint">Tidsordning följer schemat med tre sammanhängande periodblock. Rangordning sorterar globalt med fasta bakgrundsband i par; hovra på en stapel för lektionens period.</p>
+        </section>
+
+        <section class="detail-section" aria-labelledby="detail-title">
+          <div class="section-heading detail-heading">
+            <div>
+              <p class="eyebrow">Lager 2 · förstoringsglaset</p>
+              <h2 id="detail-title"><span id="selected-subject">Svenska</span> <span class="heading-subtitle">· välj en elevs tidslinje</span></h2>
+            </div>
+            <p id="lesson-group-count" class="chart-explainer">Gruppens lektion</p>
+          </div>
+          <div class="student-picker-heading">
+            <h3>Elever i gruppen</h3>
+            <span id="student-picker-hint">Välj en elev för att se den individuella pulskurvan.</span>
+          </div>
+          <div id="student-picker" class="student-picker" role="group" aria-label="Välj elev i gruppen"></div>
+          <div class="selected-student-line">
+            <span class="selected-student-dot"></span>
+            <strong id="selected-student-name">Elev 1</strong>
+            <span>· Puls under lektionen</span>
+          </div>
+          <div class="chart-frame detail-chart-frame">
+            <canvas id="lesson-chart" aria-label="Vald elevs pulskurva under den valda lektionen"></canvas>
+          </div>
+          <p class="chart-hint lesson-hint">Den gröna zonen är elevens personliga spann. Kurvan visar när förändringen skedde – inte vad eleven kände.</p>
+          <div class="activity-area">
+            <div class="activity-heading"><h3>Vad hände under lektionen?</h3><span>Kapitel visar aktiviteternas ordning.</span></div>
+            <div id="activity-chapters" class="activity-chapters" aria-label="Aktiviteter under Svenska"></div>
+          </div>
+        </section>
+
+        <section class="action-section" aria-labelledby="action-title">
+          <div class="section-heading action-section-heading">
+            <div>
+              <p class="eyebrow">Lager 3 · tolkning och stöd</p>
+              <h2 id="action-title">Från signal till nästa steg</h2>
+            </div>
+            <p class="chart-explainer">Sensorn visar förändring. Samtal och observation ger sammanhang.</p>
+          </div>
+          <div class="action-grid">
+            <div class="teacher-documentation">
+              <form id="support-form" class="support-form">
+                <label for="support-action">Stödinsats att prova eller följa upp</label>
+                <input id="support-action" class="form-control" list="support-action-options" autocomplete="off" placeholder="Välj eller skriv en egen insats" required>
+                <datalist id="support-action-options">
+                  <option value="Lugnt ljud / hörlurar"></option>
+                  <option value="Kort paus"></option>
+                  <option value="Dela upp instruktionen"></option>
+                  <option value="Förtydliga instruktionen"></option>
+                </datalist>
+                <label for="teacher-observation">Lärarens observation</label>
+                <textarea id="teacher-observation" class="form-control" rows="2" placeholder="Vad hände före förändringen? Vad berättade eleven?"></textarea>
+                <div class="signal-acknowledgement">
+                  <input id="signal-noticed" class="form-check-input" type="checkbox" required>
+                  <label for="signal-noticed">Jag har uppmärksammat signalen i kurvan.</label>
+                </div>
+                <button type="submit" class="btn save-note-button">Spara signal och stödinsats</button>
+                <p id="support-feedback" class="support-feedback" role="status" aria-live="polite">Noteringar sparas lokalt i den här webbläsaren.</p>
+              </form>
+              <section class="support-archive-panel" aria-labelledby="support-archive-title">
+                <div class="archive-heading">
+                  <h3 id="support-archive-title">Tidigare noteringar</h3>
+                  <span id="archive-count"></span>
+                </div>
+                <p id="archive-storage-status" class="archive-storage-status">Demodata: använd inte riktiga elevuppgifter i prototypens lokala arkiv.</p>
+                <div id="support-archive" class="support-archive" aria-live="polite"></div>
+              </section>
+            </div>
+            <div class="action-context">
+              <div class="data-papers">
+                <section class="raw-panel" aria-labelledby="raw-title">
+                  <p class="eyebrow" id="raw-title">Papper 1 · Rådata (sensor)</p>
+                  <pre id="raw-payload" class="raw-json">Väntar på sensordata …</pre>
+                </section>
+                <section class="schedule-panel" aria-labelledby="schedule-title">
+                  <p class="eyebrow" id="schedule-title">Papper 2 · Schema</p>
+                  <dl class="schedule-details">
+                    <div><dt>Tid</dt><dd id="schedule-time">–</dd></div>
+                    <div><dt>Aktivitet</dt><dd id="schedule-activity">–</dd></div>
+                  </dl>
+                </section>
+              </div>
+              <section class="interpretation-panel" aria-labelledby="interpretation-title">
+                <p class="eyebrow" id="interpretation-title">Papper 3 · Information → möjlig kunskap</p>
+                <p id="teacher-note">Välj ett ämne och en elev för att sätta pulskurvan i sitt sammanhang.</p>
+                <small>Återkommande noteringar kan hjälpa dig förbereda stöd. De är inte en prognos och visar inte att en åtgärd orsakat en förändring.</small>
+              </section>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Elevvyn döljer skalor och varningsfärger för att kännas avskalad. -->
+      <section id="student-view" class="role-view d-none" aria-labelledby="student-title">
+        <header class="page-heading student-heading">
+          <div><p class="eyebrow">Din stund</p><h1 id="student-title">Ta det i din takt.</h1><p class="heading-copy">Du kan ta en liten paus när det passar dig.</p></div>
+        </header>
+        <section class="student-calm-area">
+          <div class="student-wave-copy"><span class="calm-orb" aria-hidden="true"></span><div><h2>En lugn stund</h2><p>Följ den mjuka vågen. Andas in när den stiger och ut när den sjunker.</p></div></div>
+          <div class="chart-frame student-chart-frame"><canvas id="student-chart" aria-label="Lugn pulsvåg"></canvas></div>
+          <div class="student-actions">
+            <p id="student-action-message">Vill du prova en kort aktivitet?</p>
+            <button type="button" class="btn calm-action-button" data-student-action="audio">Sätt på lugnt ljud</button>
+            <button type="button" class="btn calm-action-button secondary-action" data-student-action="break">Be om paus</button>
+            <button type="button" class="btn calm-action-button secondary-action" data-student-action="puzzle">Prova ett mikro-pussel</button>
+          </div>
+        </section>
+      </section>
+
+      <!-- Vårdnadshavarens vy är avsiktligt kort och fungerar även på mobil. -->
+      <section id="parent-view" class="role-view d-none parent-view" aria-labelledby="parent-title">
+        <header class="page-heading">
+          <div><p class="eyebrow">Skoldagen · tisdag</p><h1 id="parent-title">En kort dagssammanfattning</h1><p class="heading-copy">En överblick att använda som stöd för ett samtal.</p></div>
+        </header>
+        <section class="parent-summary">
+          <div class="section-heading">
+            <div><p class="eyebrow">Dagens överblick</p><h2>Förmiddag och eftermiddag</h2></div>
+            <p class="chart-explainer">Minuter utanför ditt barns personliga spann</p>
+          </div>
+          <div class="chart-frame parent-chart-frame"><canvas id="parent-chart" aria-label="Översikt över förmiddag och eftermiddag"></canvas></div>
+          <div class="support-summary"><span class="support-icon" aria-hidden="true">✓</span><p><strong>Det här provades</strong><br>Eleven provade lugnt ljud vid läsning. Fråga gärna hur det kändes.</p></div>
+          <p class="parent-disclaimer">Pulsmätning är bara en pusselbit och säger inte ensam hur någon mår.</p>
+        </section>
+      </section>
+    </main>
+    <footer class="app-footer"><p>Demodata för en prototyp. CalmWave är ett stöd för samtal och anpassningar – inte ett verktyg för diagnos.</p></footer>
+
+    <!-- Chart.js ritar diagrammen på canvas-elementen ovan. -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
