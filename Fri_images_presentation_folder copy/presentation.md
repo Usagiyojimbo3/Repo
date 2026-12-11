@@ -14,11 +14,12 @@
 - En global databas med olika bibliotek inne där komponenter och andra element finns att använda
 - Processen fungerar som så att det skickas en Request och Response som senare sparas i cache minnet (alltså ramminet)
 
-<img src="/Users/jojo/Documents/Macbook/Obsidian/Archi_Hub_System🏝️/2_👤_Body/01_⽊_Tree_of_life/004_⚪️L4_Disciplines/0001_Current/00003_🎓_Education_MDU/04_Education_MDU/ITE_130_Interaktiva användargränssnitt/CalmWave/images_presentation_folder/SCR-20261211-hkyz.png" alt="Slide 1 chart" class="img-fluid rounded">
+<img width="784" height="575" alt="SCR-20261211-hkyz" src="https://github.com/user-attachments/assets/7fa02d5c-c36a-4be3-bccc-df70914581ed" />
 <br><br>
 
 ###  Atomic Design
-<img src="/Users/jojo/Documents/Macbook/Obsidian/Archi_Hub_System🏝️/2_👤_Body/01_⽊_Tree_of_life/004_⚪️L4_Disciplines/0001_Current/00003_🎓_Education_MDU/04_Education_MDU/ITE_130_Interaktiva användargränssnitt/CalmWave/images_presentation_folder/Atomic-Design-Systems-01.webp" alt="Slide 1 chart" class="img-fluid rounded">
+<img width="936" height="346" alt="Atomic-Design-Systems-01" src="https://github.com/user-attachments/assets/7ede213b-d27c-4a41-8672-f370e20ecca6" />
+
 <br><br>
 
 ### Koppling till Bootstrap och Chart.js
@@ -48,7 +49,8 @@ steg 2
 - Lättare individuel view
 - Spåra mönster över tid
 - Mer specefikt om själva problemet
-<img src="/Users/jojo/Documents/Macbook/Obsidian/Archi_Hub_System🏝️/2_👤_Body/01_⽊_Tree_of_life/004_⚪️L4_Disciplines/0001_Current/00003_🎓_Education_MDU/04_Education_MDU/ITE_130_Interaktiva användargränssnitt/CalmWave/images_presentation_folder/SCR-20261211-idnh.png" alt="Slide 1 chart" class="img-fluid rounded">
+<img width="752" height="546" alt="SCR-20261211-idnh" src="https://github.com/user-attachments/assets/c708dd98-02e8-4f57-8758-b76556699203" />
+
 
 Steg 3
 - Ramverket behöver begränsning för att kunna anpassa sig då används 
